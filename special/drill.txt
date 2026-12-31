@@ -1,0 +1,4 @@
+# Drill 課程 bank（group 9/10，ZE07）：ZE07L101/102 各 209 筆、ZE07L201/202 各 239 筆。
+# 現況：全 placeholder（生成器以主詞池 2–3 字詞填滿），本 repo 尚無真詞。
+# 未來補課程詞時在此檔以 [ZE07Lxxx] 區塊收錄，筆數須與上列結構一致，
+# 並同步修改遊戲生成器（目前生成器對 drill 一律 placeholder，見 docs/sync.md）。

@@ -1,0 +1,19 @@
+name: 加詞
+description: 建議新增主詞池詞彙
+labels: ["加詞"]
+body:
+  - type: textarea
+    id: words
+    attributes:
+      label: 詞彙（一行一詞，可多詞）
+      description: 2-5 字、無標點。格式可寫「詞」或「級別 分類 詞」，不確定級別/分類可留空由維護者判斷。
+      placeholder: |
+        010 日常 蘋果
+        諧音 年年有魚
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 補充說明（選填）
+      description: 梗的出處、諧音讀法、為什麼好打等。

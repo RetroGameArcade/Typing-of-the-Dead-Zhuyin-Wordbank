@@ -1,0 +1,24 @@
+name: 改詞
+description: 建議修改或刪除現有詞彙
+labels: ["改詞"]
+body:
+  - type: input
+    id: original
+    attributes:
+      label: 現有詞彙
+      placeholder: 例：年年有魚（L080 諧音）
+    validations:
+      required: true
+  - type: input
+    id: suggestion
+    attributes:
+      label: 建議改成（刪除請寫「刪除」）
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由
+      description: 錯字、用語不台灣、注音難選、尺度問題等。
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: 新問答題
+description: 建議新增 quiz / choices 題目
+labels: ["問答題"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 題型
+      options:
+        - quiz（1 問題 + 8 正解 + 10 錯解）
+        - choices（1 問題 + 3 選項）
+        - stories（4 行故事）
+        - sets（10 行主題組）
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: 題目內容（一行一項，依題型筆數）
+      description: quiz 請依序寫問題、8 個正解、10 個錯解；choices 寫問題與 3 個選項。
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 補充說明（選填）

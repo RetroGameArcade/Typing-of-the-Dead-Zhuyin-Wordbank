@@ -1,0 +1,14 @@
+# 主題組 sets/genre bank（group 7，ZE05L101–L188，共 88 bank）：每 bank 10 行一組。
+# 現況：僅 ZE05L101 為真詞（台灣小吃組）；其餘為 placeholder（主詞池 2–3 字詞）。
+# Original 模式 genre dictionary 依序出詞。補真內容時新增 [ZE05Lxxx] 區塊（10 行）。
+[ZE05L101]
+鹹酥雞
+珍珠奶茶
+雞排
+臭豆腐
+蚵仔煎
+大腸包小腸
+胡椒餅
+地瓜球
+芒果冰
+木瓜牛奶
